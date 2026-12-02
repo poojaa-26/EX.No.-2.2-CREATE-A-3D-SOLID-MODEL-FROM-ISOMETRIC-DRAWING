@@ -92,7 +92,7 @@ Press Ctrl + S (or Cmd + S) to save your design to your Fusion 360 project folde
 
 <img width="520" height="387" alt="image" src="https://github.com/user-attachments/assets/187294c4-ca57-4be1-a17d-0bd550d16362" />
 
-<img width="1010" height="716" alt="Screenshot 2026-12-01 191238" src="https://github.com/user-attachments/assets/c84a5bd0-83ad-4594-b658-07cb6ee58a64" />
+<img width="1003" height="702" alt="image" src="https://github.com/user-attachments/assets/fd73bb62-1872-4fc1-af59-dbf78653b915" />
 
 RESULT: 
  Thus the given sketch is drawn and drafted using fusion 360
